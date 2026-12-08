@@ -44,7 +44,10 @@ resolve_metrics_param <- function(metrics) {
          metrics, call. = FALSE)
   }
 
-  wl_keys   <- c("waterlevel")
+  # variations of metric names found in metric column of input data and metadata
+  # must match
+
+  wl_keys   <- c("waterlevel", "wl")
   do_keys   <- c("do", "dissolvedoxygen")
   cond_keys <- c("conductivity", "cond")
 
