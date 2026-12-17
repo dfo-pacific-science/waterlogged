@@ -25,7 +25,7 @@ devtools::check(vignettes = FALSE) # Operating system test
 # ===================================
 # remove.packages("waterlogged")
 # install.packages(getwd(), repos = NULL, type = "source")
-# devtools::install_github("dfo-pacific-science/waterlogged")
+# remotes::install_git("https://github.com/dfo-pacific-science/waterlogged.git")
 # library(waterlogged)
 # Installing unfinished package to computer...
 # Check on cran against LTR version of R
